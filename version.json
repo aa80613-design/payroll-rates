@@ -1,13 +1,11 @@
 {
-  "version": "2.4.6",
-  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.6/PayrollManager.exe",
-  "sha256": "56ef282e4d4903edfcacc5411787ee9ba05c04dc8959ad30b54170cfe73d21da",
-  "size": 31490736,
+  "version": "2.4.7",
+  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.7/PayrollManager.exe",
+  "sha256": "3cc1ab0395692c58913e686d7c544e4d5b5aae7b71d8a65b79b9375588be2ef6",
+  "size": 31495149,
   "important": false,
   "date": "2026-12-15",
   "notes": [
-    "시급제 직원 지원 (시급 × 근무시간, 주휴수당 자동 계산, 최저임금 경고)",
-    "명세서·급여대장에 근무시간·주휴수당 표시 (시급제 직원이 있을 때)",
-    "새 데이터 파일을 만들 때 사업장 정보(업종·인원·급여 형태)부터 입력 · '병원 정보' 탭을 '사업장 정보'로 변경"
+    "급여 기준에서 월급제·시급제를 골라 입력 (기간마다 다르게 지정 가능)"
   ]
 }
