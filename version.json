@@ -1,15 +1,12 @@
 {
-  "version": "2.4.2",
-  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.2/PayrollManager.exe",
-  "sha256": "1d380cd35a3cbb1eeacdfabdf0421758dbf619ecac9d53be003cc43aa541362f",
-  "size": 31437775,
+  "version": "2.4.3",
+  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.3/PayrollManager.exe",
+  "sha256": "c0a29e014222b8d986e573ab702f2aad62558737d6e98421b0bad04bec114eb9",
+  "size": 31468643,
   "important": false,
   "date": "2026-12-15",
   "notes": [
-    "소득세 자동 계산 (국세청 근로소득 간이세액표 2026.3.1 시행)",
-    "월 중간 입사·퇴사자 일할 계산",
-    "급여 마감 기능",
-    "프로그램 자동 업데이트 (백신에 막히지 않는 방식으로 개선)",
-    "사용매뉴얼.pdf 포함"
+    "실행할 때 '불러오는 중' 시작 화면 표시",
+    "설치 파일(Windows 앱 목록 등록·시작 메뉴·바탕화면 아이콘) 제공"
   ]
 }
