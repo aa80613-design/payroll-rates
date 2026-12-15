@@ -1,12 +1,15 @@
 {
-  "version": "2.4.1",
-  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.1/PayrollManager.exe",
-  "sha256": "39fe9774f9c2f4f3bebff9acbf309e3f26ca8f60fd29c91b7c029ca214bedf08",
-  "size": 31439218,
+  "version": "2.4.2",
+  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.2/PayrollManager.exe",
+  "sha256": "1d380cd35a3cbb1eeacdfabdf0421758dbf619ecac9d53be003cc43aa541362f",
+  "size": 31437775,
   "important": false,
   "date": "2026-12-15",
   "notes": [
-    "자동 업데이트 테스트 버전",
-    "배포 파일에 사용매뉴얼.pdf 추가"
+    "소득세 자동 계산 (국세청 근로소득 간이세액표 2026.3.1 시행)",
+    "월 중간 입사·퇴사자 일할 계산",
+    "급여 마감 기능",
+    "프로그램 자동 업데이트 (백신에 막히지 않는 방식으로 개선)",
+    "사용매뉴얼.pdf 포함"
   ]
 }
