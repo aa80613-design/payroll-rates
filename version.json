@@ -1,0 +1,12 @@
+{
+  "version": "2.4.1",
+  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.1/PayrollManager.exe",
+  "sha256": "39fe9774f9c2f4f3bebff9acbf309e3f26ca8f60fd29c91b7c029ca214bedf08",
+  "size": 31439218,
+  "important": false,
+  "date": "2026-12-15",
+  "notes": [
+    "자동 업데이트 테스트 버전",
+    "배포 파일에 사용매뉴얼.pdf 추가"
+  ]
+}
