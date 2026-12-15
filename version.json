@@ -1,13 +1,11 @@
 {
-  "version": "2.4.4",
-  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.4/PayrollManager.exe",
-  "sha256": "00d1334e824150d34f5792dc469430f6a91f0ce214511fa24daf7c9dd2427a98",
-  "size": 31482170,
+  "version": "2.4.5",
+  "url": "https://github.com/aa80613-design/payroll-rates/releases/download/v2.4.5/PayrollManager.exe",
+  "sha256": "afcd39f13fb185246f042f8058f3f79d55b0fb48ba4ae82d54137ee4eb69f161",
+  "size": 31481564,
   "important": false,
   "date": "2026-12-15",
   "notes": [
-    "연장·야간·휴일 시간을 넣으면 수당 자동 계산 (통상시급·가산율 설정 가능)",
-    "급여대장 PDF 오른쪽 끝 잘림 수정 (칸이 좁으면 글자 크기 자동 맞춤)",
-    "급여대장에 사번·부서·직위 칸을 골라서 표시 (화면·PDF·엑셀 모두 적용)"
+    "'연장·야간 시간' 칸 더블클릭 시 입력 창이 열리지 않던 문제 수정"
   ]
 }
